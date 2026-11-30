@@ -134,7 +134,7 @@ Demais tipos não serão considerados.
 
 45. Calcule e mostre a série 1 – 2/4 + 3/9 – 4/16 + 5/25 - ... + 15/225
 
-## Parte 4 - Algoritmos Modularizados em Python
+## Parte 3 - Algoritmos Modularizados em Python
 
 ### Questão 1:
 Refazer os exercícios do 18 ao 26 com procedimentos (Sem retorno) em Python SEM
